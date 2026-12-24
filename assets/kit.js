@@ -7,7 +7,7 @@
   var mq = function (q) { return window.matchMedia ? window.matchMedia(q) : { matches: false }; };
   var reduceMq = mq('(prefers-reduced-motion: reduce)');
   var fineMq = mq('(hover: hover) and (pointer: fine)');
-  Q.reduced = function () { return reduceMq.matches; };
+  Q.reduced = function () { return false; /* animations always on, whatever the system setting */ };
 
   /* ---------- Sound (Web Audio, no files; off until the visitor turns it on) ---------- */
   var ctx = null, soundOn = false, lastBlip = 0;

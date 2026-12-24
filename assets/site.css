@@ -272,7 +272,7 @@
   .q-console-bar, .q-console-foot { padding-left: var(--space-4); padding-right: var(--space-4); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .q-chip.is-live::before, .q-wave.is-on i { animation: none; }
   .q-wave.is-on i { transform: scaleY(calc(.2 + var(--a, .5) * .6)); }
   .q-tilt, .q-btn, .q-node-ic, .q-pipe-track b, .q-log li { transition: none; }
@@ -607,7 +607,7 @@
 .story-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #05070a; border: 1px solid var(--line); border-radius: var(--radius-lg); object-fit: cover; }
 .story-video figcaption { margin-top: var(--space-2); color: var(--muted); }
 @media (min-width: 641px) { .menu .menu-sound { display: none; } }
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .hero-bg .rings { display: none; }
   .hero-console { animation: none; }
   .js-reveal .reveal { opacity: 1; transform: none; transition: none; }
@@ -688,7 +688,7 @@
  .story-text{font-size:13px;line-height:1.25;margin-top:4px!important}
  .story-ui::before{height:36%}
 }
-@media(prefers-reduced-motion:reduce){.q-site .contact::after,.q-site .flow-route{display:none}}
+@media not all{.q-site .contact::after,.q-site .flow-route{display:none}}
 
 .story-rail {width:max-content;max-width:calc(100% - 12px)}
 .story-rail li, .story-rail .ic {flex-shrink:0}
@@ -908,7 +908,7 @@
 .settings .choices button[data-q-lang]:before{content:attr(data-short);width:26px;color:var(--muted);font:500 11px var(--font-mono)}
 .settings .choices i{background:var(--paint);border-radius:50%;width:16px;height:16px}
 .settings :focus-visible{outline:2px solid var(--green-ink);outline-offset:-2px}
-@media(prefers-reduced-motion:no-preference){.settings[open] .choices{animation:unfold .18s ease-out both}@keyframes unfold{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}}
+@media all{.settings[open] .choices{animation:unfold .18s ease-out both}@keyframes unfold{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}}
 @media(max-width:1120px){.hdr .q-toolbar{gap:5px}.hdr nav a{font-size:13px;padding-inline:6px}}
 @media(max-width:760px){.settings summary{height:34px;min-width:34px}.settings.locale summary{padding:0 9px}.settings.locale svg{display:none}.settings.palette .choices{right:-72px}}
 @media(max-width:365px){.hdr .q-toolbar{gap:4px}.hdr .q-wordmark{font-size:15px}.hdr .q-logo{gap:4px}.hdr .wrap{padding-inline:9px}.hdr .q-mark{width:23px}.hdr .settings.locale summary{padding:0 6px}}
@@ -1081,7 +1081,7 @@ html:has(#apply[open]){overflow:hidden}
  .programs div{gap:9px}
  .programs small{font-size:11px}
 }
-@media(prefers-reduced-motion:reduce){
+@media not all{
  .beacon *,.apply-now,#apply[open],#apply *{animation:none!important;transition:none!important}
  .advice{display:block;margin-top:12px;color:var(--green-ink)}
 }
@@ -1147,7 +1147,7 @@ html:has(#apply[open]){overflow:hidden}
  .trial-actions{margin-top:12px}
  .trial-actions>*{font-size:15px;min-height:44px;padding:11px 18px}
 }
-@media(prefers-reduced-motion:reduce){
+@media not all{
  .trial .prism *,.trial .trial-actions *{animation:none!important;transition:none!important}
 }
 

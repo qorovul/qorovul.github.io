@@ -54,4 +54,4 @@
 .dm-note a{color:var(--green-ink);white-space:nowrap}
 @media(max-width:900px){.q-site .dm-mini:not([data-state=idle]){display:block}.dm-head,.dm-grid{grid-template-columns:minmax(0,1fr)}.dm-text{flex-basis:auto}}
 @media(max-width:560px){.dm-back span{display:none}.dm-back{margin-left:0}.dm-bar .q-btn{flex:1 1 100%}.dm-lang{margin:4px 0 0;width:100%;justify-content:space-between}.dm-text{font-size:16px}}
-@media(prefers-reduced-motion:reduce){.dm *,.dm *::before{animation:none!important;transition:none!important}}
+@media not all{.dm *,.dm *::before{animation:none!important;transition:none!important}}
